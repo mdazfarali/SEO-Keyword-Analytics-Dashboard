@@ -18,6 +18,7 @@ SEO teams often struggle to identify which keywords can generate the highest tra
 - Power Query
 - DAX
 - Microsoft Excel
+- SQL
 
 ---
 
