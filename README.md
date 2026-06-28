@@ -36,7 +36,7 @@ SEO teams often struggle to identify which keywords can generate the highest tra
 
 ## 📸 Dashboard Preview
 
-*(Dashboard screenshot will be added here.)*
+![SEO Dashboard](Screenshot%202026-06-28%20213305.png)
 
 ---
 
